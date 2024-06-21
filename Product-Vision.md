@@ -1,4 +1,4 @@
-# To provide the best way to type quick notes wherever you've got internet
+To provide the best way to type quick notes wherever you've got internet
 
 ## What are we doing?
 In order to focus on user outcomes instead of business goals, I'll answer a question:
